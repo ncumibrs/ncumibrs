@@ -1,0 +1,17 @@
+{
+  "name": "ncumibrs",
+  "version": "1.0.0",
+  "description": "國立中央大學 調酒社 (分子創意飲品研究社) 官方網站",
+  "scripts": {
+    "start": "npx serve .",
+    "deploy": "gh-pages -d . --dotfiles"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ncumibrs/ncumibrs.git"
+  },
+  "license": "MIT"
+}
