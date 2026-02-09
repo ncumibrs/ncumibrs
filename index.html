@@ -1,14 +1,323 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-TW">
 <head>
-    <!--Favicon-->
-    <link rel="shortcut icon" href="https://ncumibrs.github.io/ncumibrs/aqmg9-iaccl-001.ico" type="image/x-icon">
-    <link rel="icon" href="https://ncumibrs.github.io/ncumibrs/aqmg9-iaccl-001.ico" type="image/x-icon">
-    <meta name="google-site-verification" content="9l1wcOOxhezGLskWuHJHrg3g-5LGYDLUQ7_mRpoy3Ig" /><meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0;url=Home.html">
-    <title>Redirecting</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="國立中央大學 調酒社 (分子創意飲品研究社) 官方網站">
+  <meta name="google-site-verification" content="9l1wcOOxhezGLskWuHJHrg3g-5LGYDLUQ7_mRpoy3Ig">
+  <title data-lang="zh">國立中央大學 調酒社 | 分子創意飲品研究社</title>
+  <title data-lang="en">NCU Bartending Club | Molecular Creative Beverage Research</title>
+  <link rel="shortcut icon" href="aqmg9-iaccl-001.ico" type="image/x-icon">
+  <link rel="icon" href="aqmg9-iaccl-001.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-    <p>If you are not redirected, <a href="Home.html">click here</a>.</p>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="85aaa70e329e49581dd8fd856683f85a.jpg" alt="NCU MIBRS Logo">
+        <span data-lang="zh">調酒社</span>
+        <span data-lang="en">NCU Bar</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="member.html">
+              <span data-lang="zh">調酒師</span>
+              <span data-lang="en">Bartenders</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://cake11298.github.io/ncu-bar-simulator/" target="_blank" rel="noopener">
+              <span data-lang="zh">調酒遊戲</span>
+              <span data-lang="en">Bar Game</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">
+              <span data-lang="zh">聯繫我們</span>
+              <span data-lang="en">Contact</span>
+            </a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              <span data-lang="zh">更多</span>
+              <span data-lang="en">More</span>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="rules.html">
+                <i class="bi bi-journal-check me-2"></i>
+                <span data-lang="zh">社團規則</span>
+                <span data-lang="en">Club Rules</span>
+              </a></li>
+              <li><a class="dropdown-item" href="history.html">
+                <i class="bi bi-clock-history me-2"></i>
+                <span data-lang="zh">歷史活動</span>
+                <span data-lang="en">Event History</span>
+              </a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="https://www.instagram.com/ncumibrs2024/" target="_blank" rel="noopener">
+                <i class="bi bi-instagram me-2"></i>Instagram
+              </a></li>
+              <li><a class="dropdown-item" href="https://www.youtube.com/channel/UCmj8LLHR5UIR3ILWsWM_tcQ" target="_blank" rel="noopener">
+                <i class="bi bi-youtube me-2"></i>YouTube
+              </a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <div class="lang-switcher">
+              <button class="btn btn-sm" data-lang="zh">中文</button>
+              <button class="btn btn-sm" data-lang="en">EN</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image: url('c6777800d36f49535d9387236598848b.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>
+        <span data-lang="zh">國立中央大學 調酒社</span>
+        <span data-lang="en">NCU Bartending Club</span>
+        <span class="accent">
+          <span data-lang="zh">分子創意飲品研究社</span>
+          <span data-lang="en">Molecular Creative Beverage Research Society</span>
+        </span>
+      </h1>
+      <p class="lead">
+        <span data-lang="zh">用最學術的方式，做最感性的事情。</span>
+        <span data-lang="en">Doing the most passionate things in the most academic way.</span>
+      </p>
+      <p class="hashtags">#中央調酒社 #中央分子創調社 #中央飲品社</p>
+      <div class="mt-4">
+        <a href="member.html" class="btn btn-primary-custom me-2">
+          <span data-lang="zh">認識我們</span>
+          <span data-lang="en">Meet Us</span>
+        </a>
+        <a href="https://www.instagram.com/ncumibrs2024/" target="_blank" rel="noopener" class="btn btn-outline-custom">
+          <i class="bi bi-instagram me-1"></i>
+          <span data-lang="zh">追蹤 IG</span>
+          <span data-lang="en">Follow IG</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <p class="subtitle">ABOUT US</p>
+        <h2>
+          <span data-lang="zh">關於我們</span>
+          <span data-lang="en">About Us</span>
+        </h2>
+        <div class="divider"></div>
+      </div>
+      <div class="row about-row align-items-center g-4">
+        <div class="col-12 col-lg-6 order-2 order-lg-1 fade-in">
+          <div class="about-text">
+            <p data-lang="zh">在分子創意飲品研究社中，我們希望這個社群作為人類豐富飲料文化的載體，並且致力於探索與創新，不斷嘗試不同的調酒技術與烹飪技法，用最學術的方式做最感性的事情。</p>
+            <p data-lang="zh">這裡不僅是學習的平台，更是一個知識分享與交流的社群，我們定期舉辦工作坊、講座與互動活動，讓有興趣的人一起學習成長。</p>
+            <p data-lang="en">At the Molecular Creative Beverage Research Society, we aspire to serve as a vessel for humanity's rich beverage culture. We are dedicated to exploration and innovation, continuously experimenting with different bartending techniques and culinary methods — doing the most passionate things in the most academic way.</p>
+            <p data-lang="en">This is not just a learning platform, but a community for knowledge sharing and exchange. We regularly host workshops, lectures, and interactive events so that anyone with interest can learn and grow together.</p>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 order-1 order-lg-2 fade-in">
+          <div class="about-image">
+            <img src="e5b809f1d3e8d58922fa1d579095b432.jpg" alt="About NCU MIBRS">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Course Section -->
+  <section class="section" style="background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-dark) 100%);">
+    <div class="container">
+      <div class="section-title fade-in">
+        <p class="subtitle">INCOMING IDEA</p>
+        <h2>
+          <span data-lang="zh">112-2 學期內容</span>
+          <span data-lang="en">112-2 Semester Courses</span>
+        </h2>
+        <div class="divider"></div>
+      </div>
+      <div class="row g-4">
+        <!-- Course 1 -->
+        <div class="col-12 col-md-6 col-lg-4 fade-in">
+          <div class="course-card">
+            <div class="card-img-wrapper">
+              <img src="9242efa8ed4bb1e6adda31ab0aa54dbe.jpg" alt="教父">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                <span data-lang="zh">美國往事、教父系列電影</span>
+                <span data-lang="en">Once Upon a Time in America & The Godfather</span>
+              </h5>
+              <p class="card-text">
+                <span data-lang="zh">教父是一個非常有名的西西里黑手黨色彩的美國電影，由電影裡面的教父，構思出這杯經典調酒，透過《教父》及禁酒令時期的探討，深化對於當代文化與歷史背景的跨領域學習、了解。</span>
+                <span data-lang="en">The Godfather is a famous American film with Sicilian mafia themes. Inspired by the movie, we crafted this classic cocktail while exploring the Prohibition era, deepening our cross-disciplinary understanding of contemporary culture and historical context.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Course 2 -->
+        <div class="col-12 col-md-6 col-lg-4 fade-in">
+          <div class="course-card">
+            <div class="card-img-wrapper">
+              <img src="472ba279099177aa75b63eb45bc315ae.jpg" alt="難忘經典">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                <span data-lang="zh">難忘經典情人節系列</span>
+                <span data-lang="en">Unforgettable Classics — Valentine's Series</span>
+              </h5>
+              <p class="card-text">
+                <span data-lang="zh">難忘經典是國際調酒協會統計的經典調酒集合，有些調酒紀念逝去的愛人如瑪格麗特、法式75。我們打算以性感海灘與粉紅佳人做為示範的調飲，訴不盡的浪漫情懷，用調酒的方式展現。</span>
+                <span data-lang="en">Unforgettable Classics features IBA-recognized cocktails. Some honor lost loves, like the Margarita and French 75. We demonstrate with Sex on the Beach and Pink Lady — endless romance expressed through mixology.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Course 3 -->
+        <div class="col-12 col-md-6 col-lg-4 fade-in">
+          <div class="course-card">
+            <div class="card-img-wrapper">
+              <img src="ad171cd65c1f133c1ecd67e4e67337aa.jpg" alt="皇家賭場">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                <span data-lang="zh">不可能的任務：皇家賭場</span>
+                <span data-lang="en">Mission Impossible: Casino Royale</span>
+              </h5>
+              <p class="card-text">
+                <span data-lang="zh">探討『皇家賭場』中的主題、人物和情節，並討論其對當代文化的影響，尤其是 James Bond。透過「古巴微風」來探索電影中的冒險精神和高雅氛圍。</span>
+                <span data-lang="en">We explore the themes, characters, and plot of Casino Royale, discussing its cultural impact — especially James Bond. Through the Cuba Libre, we capture the adventurous spirit and elegant atmosphere of the film.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Course 4 -->
+        <div class="col-12 col-md-6 col-lg-4 fade-in">
+          <div class="course-card">
+            <div class="card-img-wrapper">
+              <img src="c025029d71390bf13331a9adabf0580e.jpg" alt="極限冒險">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                <span data-lang="zh">極限冒險與自我超越</span>
+                <span data-lang="en">Extreme Adventure & Self-Transcendence</span>
+              </h5>
+              <p class="card-text">
+                <span data-lang="zh">我們不僅將探索如何將極限冒險的精神轉化為飲品創作的藝術，也將挑戰自我、超越界限。這將是一次激情滿滿的旅程，讓我們一起用 Mojito 為這次冒險畫上完美的句點。</span>
+                <span data-lang="en">We explore how to transform the spirit of extreme adventure into the art of beverage creation, challenging ourselves to transcend limits. Let's conclude this passionate journey with a perfect Mojito.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Course 5 -->
+        <div class="col-12 col-md-6 col-lg-4 fade-in">
+          <div class="course-card">
+            <div class="card-img-wrapper">
+              <img src="17af6f6bcec83b44d20ae71bc814704d.jpg" alt="餐酒搭配">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                <span data-lang="zh">餐酒搭配與精釀啤酒</span>
+                <span data-lang="en">Food Pairing & Craft Beer</span>
+              </h5>
+              <p class="card-text">
+                <span data-lang="zh">我們準備了餐酒搭配與精釀啤酒的內容，讓社員品嘗不同啤酒的酸度、甜度、香氣、苦度等，體驗味覺的多重層次。</span>
+                <span data-lang="en">We've prepared food pairing and craft beer sessions, letting members taste different beers' acidity, sweetness, aroma, and bitterness — experiencing multiple layers of flavor.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Course 6 -->
+        <div class="col-12 col-md-6 col-lg-4 fade-in">
+          <div class="course-card">
+            <div class="card-img-wrapper">
+              <img src="9ddc9a3133091b330bc138b7a217f5de.jpg" alt="跨界合作">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">
+                <span data-lang="zh">跨界合作</span>
+                <span data-lang="en">Cross-disciplinary Collaboration</span>
+              </h5>
+              <p class="card-text">
+                <span data-lang="zh">本次社課將從藝術和文化的角度切入，探討如何將電影的敘事元素與情感轉化為一款飲品，並透過這款飲品來體現電影的風格和情調。</span>
+                <span data-lang="en">This session approaches from an artistic and cultural perspective, exploring how to transform a film's narrative elements and emotions into a beverage that embodies the movie's style and mood.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Section -->
+  <section class="join-section fade-in">
+    <div class="container">
+      <h2>
+        <span data-lang="zh">JOIN US ! 晚了人就滿啦</span>
+        <span data-lang="en">JOIN US! Don't miss out!</span>
+      </h2>
+      <p>
+        <span data-lang="zh">如果你有興趣，歡迎直接聯繫我們的 IG！我們也在招募有想學習調酒的人加入我們。</span>
+        <span data-lang="en">If you're interested, feel free to reach out on our Instagram! We're also recruiting people who want to learn bartending.</span>
+      </p>
+      <a href="https://www.instagram.com/ncumibrs2024/" target="_blank" rel="noopener" class="btn btn-primary-custom">
+        <i class="bi bi-instagram me-2"></i>
+        <span data-lang="zh">追蹤我們</span>
+        <span data-lang="en">Follow Us</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container text-center">
+      <h4 class="mb-3">
+        <span data-lang="zh">聯繫我們</span>
+        <span data-lang="en">Contact Us</span>
+      </h4>
+      <div class="contact-info">
+        <a href="mailto:ncumibrs2024@gmail.com"><i class="bi bi-envelope-fill"></i> ncumibrs2024@gmail.com</a>
+        <a href="https://www.instagram.com/ncumibrs2024/" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> ncumibrs2024</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="bi bi-facebook"></i>
+          <span data-lang="zh">中央大學分子創意飲品研究社</span>
+          <span data-lang="en">NCU MIBRS</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>
+        <span data-lang="zh">© 2024 國立中央大學 調酒社 (分子創意飲品研究社)｜本社保有最終修改、變更、活動解釋等權利</span>
+        <span data-lang="en">© 2024 NCU Bartending Club (Molecular Creative Beverage Research Society) | All rights reserved</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
